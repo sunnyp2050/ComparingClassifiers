@@ -15,9 +15,10 @@ A Portuguese banking institution runs telephone marketing campaigns to sell term
 | Finding | Detail |
 |---------|--------|
 | Class imbalance | 88.7% of clients did not subscribe; accuracy alone is misleading |
-| Best model | **K-Nearest Neighbors** (tuned) achieved the highest F1 score (~0.30) |
+| Best model (tuned) | **Decision Tree** achieved the highest F1 score (Test F1 ≈ 0.31, CV F1 ≈ 0.32) |
+| Best model (defaults) | **K-Nearest Neighbors** led among untuned models (Test F1 ≈ 0.31) |
 | Most interpretable | **Logistic Regression** — previous campaign success, contact channel, and month are top predictors |
-| Overfitting risk | Decision Trees require depth/leaf tuning to avoid memorizing training data |
+| Overfitting risk | Decision Trees overfit with default settings; tuning with `min_samples_leaf=10` improved generalization |
 | Speed vs. performance | SVM matches other models on F1 but takes ~40× longer to train |
 
 ## Actionable Recommendations
